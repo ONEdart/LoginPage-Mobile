@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RegisterApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="android:background">@color/background_color</item>
+        <!-- Add other theme customizations here if needed -->
+    </style>
+
+    <style name="Theme.RegisterApp" parent="Base.Theme.RegisterApp">
+        <!-- You can override or add more attributes here if needed -->
+    </style>
+</resources>
